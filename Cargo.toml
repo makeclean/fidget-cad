@@ -1,0 +1,16 @@
+[package]
+name = "fidget-cad"
+version = "0.1.0"
+edition = "2024"
+description = "Hierarchical Geant4-style F-Rep CAD engine and GUI built on Matt Keeter's Fidget"
+
+[dependencies]
+fidget = { version = "0.5", default-features = false, features = ["gui", "jit", "rhai", "raster", "mesh", "shapes"] }
+eframe = "0.31"
+nalgebra = { version = "0.35", features = ["serde-serialize"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ron = "0.8"
+uuid = { version = "1", features = ["v4", "serde"] }
+rfd = "0.15"
+rayon = "1"
